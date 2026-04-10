@@ -3,10 +3,12 @@ package emailgateway
 type WebhookEvent string
 
 const (
-	WebhookEventDelivered    WebhookEvent = "Delivered"
-	WebhookEventOpened       WebhookEvent = "Opened"
-	WebhookEventClicked      WebhookEvent = "Clicked"
-	WebhookEventBounced      WebhookEvent = "Bounced"
-	WebhookEventUnsubscribed WebhookEvent = "Unsubscribed"
-	WebhookEventComplained   WebhookEvent = "Complained"
+	WebhookEventSent         WebhookEvent = "sent"
+	WebhookEventDelivered    WebhookEvent = "delivered"
+	WebhookEventOpened       WebhookEvent = "opened"
+	WebhookEventClicked      WebhookEvent = "clicked"
+	WebhookEventBounced      WebhookEvent = "bounced"
+	WebhookEventUnsubscribed WebhookEvent = "unsubscribed"
+	WebhookEventComplained   WebhookEvent = "complained"
+	WebhookEventFailed       WebhookEvent = "failed"
 )
